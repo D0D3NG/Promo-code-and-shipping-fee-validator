@@ -1,5 +1,5 @@
 # Promo-code-and-shipping-fee-validator
-A promo code voucher system where certain promo codes can be used and inputing an even number will give you a 5% discount
+A promo code voucher system where certain promo codes can be used to give you a 50% discount or just freeshipping and inputing an even number will give you a 5% discount
 
 # 🛍️ Simple Promo Code Voucher System
 
